@@ -1,0 +1,42 @@
+[submodule "ComfyUI"]
+	path = ComfyUI
+	url = https://github.com/Comfy-Org/ComfyUI.git
+[submodule "ControlNet"]
+	path = ControlNet
+	url = https://github.com/lllyasviel/ControlNet.git
+[submodule "ECCV2022-RIFE"]
+	path = ECCV2022-RIFE
+	url = https://github.com/hzwer/ECCV2022-RIFE.git
+[submodule "FFmpeg"]
+	path = FFmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
+[submodule "FramePack"]
+	path = FramePack
+	url = https://github.com/lllyasviel/FramePack.git
+[submodule "HunyuanVideo"]
+	path = HunyuanVideo
+	url = https://github.com/Tencent-Hunyuan/HunyuanVideo.git
+[submodule "IP-Adapter"]
+	path = IP-Adapter
+	url = https://github.com/tencent-ailab/IP-Adapter.git
+[submodule "InstantID"]
+	path = InstantID
+	url = https://github.com/instantX-research/InstantID.git
+[submodule "LivePortrait"]
+	path = LivePortrait
+	url = https://github.com/KlingAIResearch/LivePortrait.git
+[submodule "Real-ESRGAN"]
+	path = Real-ESRGAN
+	url = https://github.com/xinntao/Real-ESRGAN.git
+[submodule "Wan2.2"]
+	path = Wan2.2
+	url = https://github.com/Wan-Video/Wan2.2.git
+[submodule "moviepy"]
+	path = moviepy
+	url = https://github.com/Zulko/moviepy.git
+[submodule "opencv"]
+	path = opencv
+	url = https://github.com/opencv/opencv.git
+[submodule "remotion"]
+	path = remotion
+	url = https://github.com/remotion-dev/remotion.git
